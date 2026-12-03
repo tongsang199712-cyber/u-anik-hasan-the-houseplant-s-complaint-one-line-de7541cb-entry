@@ -1,3 +1,4 @@
+# One-line entry: a neglected houseplant files for emancipation.
 # main.py — make.fun entry for "The Houseplant's Complaint, One Line"
 # (competition slug: u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb)
 #
